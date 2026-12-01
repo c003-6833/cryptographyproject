@@ -1,0 +1,8 @@
+cpu_model: Intel64 Family 6 Model 154 Stepping 4, GenuineIntel
+architecture: AMD64
+logical_cores: 12
+memory_gib: unknown
+os: Windows-11-10.0.26200-SP0
+python: 3.12.10 (CPython)
+cryptography: 50.0.2
+openssl: OpenSSL 4.0.3 29 Sep 2026
